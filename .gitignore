@@ -1,0 +1,5 @@
+.env
+__pycache__/
+.claude/
+src/__pycache__/
+scripts/__pycache__/
