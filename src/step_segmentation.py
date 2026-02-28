@@ -43,3 +43,21 @@ def segment_steps(text: str) -> list[str]:
                 steps.append(cleaned)
 
     return steps
+
+if __name__ == "__main__":
+    text = """
+    <think>
+    Hello, world!
+    How are you?
+    I am fine, thank you.
+    What is your name?
+    My name is John.
+    What is your age?
+    I am 20 years old.
+    What is your gender?\n\n
+
+    I am a male.
+    </think>
+    """
+    steps = segment_steps(text)
+    print(steps)
